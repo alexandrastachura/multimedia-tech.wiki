@@ -1,0 +1,1 @@
+![coins](https://raw.githubusercontent.com/vision-agh/poc_sw/master/04_Thresholding/coins.png)
